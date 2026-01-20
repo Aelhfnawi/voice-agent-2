@@ -1,0 +1,6 @@
+livekit
+livekit-agents[google]
+google-generativeai
+numpy
+python-dotenv
+aiohttp
